@@ -13,7 +13,7 @@ The airframe pairs a 10-inch GEPRC Mark4 V2 frame with 900KV brushless motors, a
 
 <p align="center">
   <img src="/assets/parts.png" alt="Flight controller hardware components and wiring layout" width="48%" />
-  <img src="/assets/motor.png" alt="Motor and ESC bench test setup" width="30%" />
+  <img src="/assets/motor.png" alt="Motor and ESC bench test setup" width="40%" />
 </p>
 
 ---
