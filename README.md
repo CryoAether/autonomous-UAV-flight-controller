@@ -2,7 +2,8 @@
 
 This repository contains the bare-metal C++ flight control firmware for a custom 10-inch carbon-fiber quadcopter built on a GEPRC Mark4 V2 frame. Designed from the ground up without relying on off-the-shelf flight stacks like Betaflight or PX4, the firmware executes a deterministic 1 kHz control loop—handling asynchronous sensor acquisition, dual-stage state estimation, cascaded attitude and altitude stabilization, and digital DShot motor actuation.
 
-![Flight Controller System Architecture](/assets/diagram.png)
+<p align="center">
+  <img src="/assets/diagram.png" alt="Flight controller hardware components and wiring layout" width="70%" />
 
 ---
 
